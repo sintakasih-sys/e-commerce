@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-dusty-rose: #A97E72;
+  --color-dusty-rose-hover: #936A5F;
+  --color-muted-rose: #C8A094;
+  --color-promo-start: #BA8E80;
+  --color-promo-end: #A67B6E;
+  --color-soft-blush: #F0DDD7;
+  --color-soft-blush-card: #F6ECE8;
+  --color-warm-cream: #FAF5F3;
+  --color-warm-ivory: #FDFBFB;
+  --color-pure-white: #FFFFFF;
+  --color-deep-espresso: #3E2D27;
+  --color-warm-charcoal: #2E2522;
+  --color-muted-taupe: #756863;
+  --color-rose-hairline: #E8DBD6;
+  --color-warm-gold: #D9A441;
+
+  --status-sage-bg: #EBF2EC;
+  --status-sage-text: #3F6A49;
+  --status-amber-bg: #FBF3E4;
+  --status-amber-text: #9A6B16;
+  --status-red-bg: #F9EBEB;
+  --status-red-text: #A33D3A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-warm-charcoal);
+    background-color: var(--color-warm-cream);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    background-color: var(--color-warm-cream);
+    color: var(--color-warm-charcoal);
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Scrollbar halus bernuansa warm blush */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF5F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8C2B9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A97E72;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
